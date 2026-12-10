@@ -64,3 +64,4 @@ plt.legend(['Regression Line','Data points'])
 <img width="914" height="885" alt="image" src="https://github.com/user-attachments/assets/0ea04c07-fc09-406f-878c-911d50511dbc" />
 
 # Result 
+Therefore, the given data using coefficient of correlation and regression line is analysed.
